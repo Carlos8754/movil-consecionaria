@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "135050538723",
+    "project_id": "consecionaria-pp",
+    "storage_bucket": "consecionaria-pp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135050538723:android:2d8557c1001db88210dfd6",
+        "android_client_info": {
+          "package_name": "com.example.consecionaria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsoPrtSvzZlpF-nsPR4uZLDpTR-Cvd-HI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
